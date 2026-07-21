@@ -22,7 +22,7 @@ COPY . .
 USER bun
 
 # A port, amin az app figyel.
-EXPOSE 3000
+EXPOSE 3003
 
 # Az alkalmazás indítása.
 CMD ["bun", "run", "index.ts"]
