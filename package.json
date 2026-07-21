@@ -1,0 +1,13 @@
+{
+  "name": "dockerbuntest",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "scripts": {},
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
